@@ -1,7 +1,7 @@
 from pathlib import Path
 import os
 from infra import InfraGerador
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from infra import logger
 
 InfraGerador()
